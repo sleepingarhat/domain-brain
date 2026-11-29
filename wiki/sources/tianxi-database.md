@@ -6,7 +6,7 @@ aliases:
   - 天喜數據庫
 sources:
   - tianxi-database
-updated: 2026-11-26
+updated: 2026-11-29
 status: active
 layer: knowledge
 ---
@@ -42,6 +42,7 @@ layer: knowledge
 - 2026-11-18 · tianxi-database · 賽果 [[跑馬地]]  — 正式賽果 · hash:e11cc4a3b6dd
 - 2026-11-22 · tianxi-database · 賽果 [[沙田]]  — 正式賽果 · hash:8ab86c8ec2e1
 - 2026-11-25 · tianxi-database · 賽果 [[跑馬地]]  — 正式賽果 · hash:3f03b27f6b80
+- 2026-11-29 · tianxi-database · 賽果 [[沙田]]  — 正式賽果 · hash:82836d99d459
 
 ## 矛盾
 
