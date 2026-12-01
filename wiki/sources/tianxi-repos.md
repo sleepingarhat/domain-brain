@@ -8,7 +8,7 @@ aliases:
   - tianxi-web
 sources:
   - tianxi-repos
-updated: 2026-12-01
+updated: 2026-12-02
 status: active
 layer: knowledge
 ---
@@ -26,11 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-11-10 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/ARCHITECTURE_AND_PAPERS.md @466a89ee · hash:bb8f73c5d1a2
-- 2026-11-10 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/docs/freeze-auto-recovery-2026-10-18.md @466a89ee · hash:285932f3de71
-- 2026-11-10 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:5f5e7d4da695
-- 2026-11-10 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/frozen-racing-api.md @78ae786a · hash:435127044aa1
-- 2026-11-10 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:9bf7f9b10fc0
 - 2026-11-11 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:880f7289e782
 - 2026-11-11 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:640be9a1064c
 - 2026-11-11 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @ac28e542 · hash:2e48a6f9e962
@@ -66,6 +61,11 @@ layer: knowledge
 - 2026-11-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:3cd3f65baa4b
 - 2026-11-29 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @8b2cb488 · hash:6c7b17960f69
 - 2026-11-29 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @8b2cb488 · hash:bfb9dbe672e9
+- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/MODEL.md @7193fac8 · hash:02f582232beb
+- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/ELO.md @7193fac8 · hash:0e8e22fa47cc
+- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/PREDICTION_LOCK.md @7193fac8 · hash:90668baeabc1
+- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/ARCHITECTURE_AND_PAPERS.md @7193fac8 · hash:6b421e032abe
+- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/docs/freeze-auto-recovery-2026-10-18.md @7193fac8 · hash:8dd0e046d933
 
 ## 矛盾
 
