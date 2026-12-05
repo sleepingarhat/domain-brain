@@ -26,10 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-11-11 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:640be9a1064c
-- 2026-11-11 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @ac28e542 · hash:2e48a6f9e962
-- 2026-11-11 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:7f0fe9539b61
-- 2026-11-12 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:978f861b2b93
 - 2026-11-12 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:38dd794a1012
 - 2026-11-15 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/README.md @1aa3f621 · hash:9623152edfda
 - 2026-11-15 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/README.md @73c5cb00 · hash:615a7e88f05d
@@ -66,6 +62,10 @@ layer: knowledge
 - 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/ARCHITECTURE_AND_PAPERS.md @7193fac8 · hash:6b421e032abe
 - 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/docs/freeze-auto-recovery-2026-10-18.md @7193fac8 · hash:8dd0e046d933
 - 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:cc0a1af5dbc1
+- 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:99920ca528ff
+- 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:628df221c66a
+- 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:a856f46187d9
+- 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:9c589ffe98d4
 
 ## 矛盾
 
