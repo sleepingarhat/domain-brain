@@ -8,7 +8,7 @@ aliases:
   - tianxi-web
 sources:
   - tianxi-repos
-updated: 2026-12-05
+updated: 2026-12-06
 status: active
 layer: knowledge
 ---
@@ -26,7 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-11-12 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:38dd794a1012
 - 2026-11-15 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/README.md @1aa3f621 · hash:9623152edfda
 - 2026-11-15 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/README.md @73c5cb00 · hash:615a7e88f05d
 - 2026-11-15 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/reviews/repository-consistency-2026-10-24.md @73c5cb00 · hash:b5f5ca74019b
@@ -66,6 +65,7 @@ layer: knowledge
 - 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:628df221c66a
 - 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:a856f46187d9
 - 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:9c589ffe98d4
+- 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:ebf89445851e
 
 ## 矛盾
 

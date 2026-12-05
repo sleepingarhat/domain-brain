@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-05 5547c940 試閘：由現行主線移走 192 個未核實重複假頁日期（原檔保留於 416e0f7 歷史版本）\n2026-12-05 416e0f7f 試閘收料：改用舊紀錄頁並核實頁面日期、SHA-256 紀錄；隔離 192 個假日期並重新收集 215 日",
+    "content_hash": "2fa8cef6762cb2f2",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-06T07:22:48+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
