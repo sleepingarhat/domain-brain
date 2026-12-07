@@ -8,7 +8,7 @@ aliases:
   - tianxi-web
 sources:
   - tianxi-repos
-updated: 2026-12-06
+updated: 2026-12-07
 status: active
 layer: knowledge
 ---
@@ -26,11 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-11-16 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @69eb1e43 · hash:173315fa19d3
-- 2026-11-16 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @69eb1e43 · hash:58e7530dcbae
-- 2026-11-16 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @69eb1e43 · hash:465dfe573b1f
-- 2026-11-16 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @69eb1e43 · hash:62964369e7bc
-- 2026-11-16 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @69eb1e43 · hash:b9062c03a512
 - 2026-11-17 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:b5038e7b8902
 - 2026-11-18 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:2f5d5fcfa094
 - 2026-11-18 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @434db609 · hash:72873be43dc2
@@ -66,6 +61,11 @@ layer: knowledge
 - 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/reviews/repository-consistency-2026-10-24.md @5fa8f1be · hash:cecf2727b2d3
 - 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/lib/freeStage.ts @5fa8f1be · hash:e05fc2b0dcd3
 - 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/lib/entitlement.ts @5fa8f1be · hash:288aa87be3f6
+- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:0fc3ca5986c3
+- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:ac33360b4385
+- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:2c610b2b3b7b
+- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:fbedc6dd9ac7
+- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:e03161675c50
 
 ## 矛盾
 
