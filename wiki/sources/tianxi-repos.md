@@ -8,7 +8,7 @@ aliases:
   - tianxi-web
 sources:
   - tianxi-repos
-updated: 2026-12-07
+updated: 2026-12-08
 status: active
 layer: knowledge
 ---
@@ -26,10 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-11-17 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:b5038e7b8902
-- 2026-11-18 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:2f5d5fcfa094
-- 2026-11-18 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @434db609 · hash:72873be43dc2
-- 2026-11-19 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @434db609 · hash:0e16ce1e376e
 - 2026-11-19 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @434db609 · hash:45b03be0510d
 - 2026-11-19 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @434db609 · hash:e51db4e0f1f5
 - 2026-11-23 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:8859815fb15b
@@ -66,6 +62,10 @@ layer: knowledge
 - 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:2c610b2b3b7b
 - 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:fbedc6dd9ac7
 - 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:e03161675c50
+- 2026-12-08 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @f4430ea3 · hash:c97ad71e055c
+- 2026-12-08 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @f4430ea3 · hash:aed25bc235ee
+- 2026-12-08 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @f4430ea3 · hash:a90fc2fd977a
+- 2026-12-08 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @f4430ea3 · hash:a03876071739
 
 ## 矛盾
 
