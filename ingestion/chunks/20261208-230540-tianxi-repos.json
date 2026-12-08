@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-08 7d729e67 試閘D1對帳：正本覆蓋期前無法核實嘅日期保留並報告\n2026-12-08 eb614817 試閘D1對帳：拒絕時保留逐行原因樣本\n2026-12-08 19e8f71d 試閘D1對帳：讀取及刪除遇D1暫時錯誤自動重試\n2026-12-08 798af02d 試閘D1對帳：馬號比對去除 horse_ 前綴，拒絕時列出原因\n2026-12-08 12fe3088 試閘D1對帳：推送前以已核實CSV清走假日期、矛盾及過期內容紀錄，fail-closed並備份\n2026-12-08 31abecd8 fix(ingest): treat HKJC 此賽馬日沒有初出馬 as an explicit empty debutant section\n2026-12-08 f8dc144b fix(ingest): treat HKJC 此賽馬日沒有初出馬 as an explicit empty debutant section\n2026-12-08 693fdea3 fix(ingest): accept HKJC dates without leading zeros (scripts/test_hkjc_wave5_visible.py)\n2026-12-08 edcfcdfa fix(ingest): accept HKJC dates without leading zeros (scripts/hkjc_wave6_surfaces.py)\n2026-12-08 c2f01580 fix(ingest): accept HKJC dates without leading zeros (scripts/hkjc_wave5_visible.py)\n2026-12-08 9fb69f4e fix(ingest): accept HKJC dates without leading zeros (scripts/hkjc_wave4_boards.py)\n2026-12-08 d22ccb66 fix(ingest): accept HKJC dates without leading zeros (scripts/hkjc_raceday_companions.py)\n2026-12-08 b45bdbbd fix(ingest): accept HKJC dates without leading zeros (scripts/hkjc_raceday_articles.py)\n2026-12-08 558840e1 fix(ingest): accept HKJC dates without leading zeros (scripts/hkjc_official_boards.py)\n2026-12-08 331bfb89 fix(ingest): accept HKJC dates without leading zeros (scripts/hkjc_entries.py)\n2026-12-08 127ace5c fix(ingest): accept HKJC dates without leading zeros (scripts/RacingChanges_Scraper.py)",
+    "content_hash": "e909f2707bd94d11",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-08T23:05:40+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
