@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-10 9c7ee477 ci: pin matched Chrome for Testing version (test_chrome_pinning.py)\n2026-12-10 89f771d7 ci: pin matched Chrome for Testing version (capy_race_daily.yml)\n2026-12-10 c2e62dc4 ci: pin matched Chrome for Testing version (capy_pool_b_daily.yml)\n2026-12-10 fb6e0e20 ci: pin matched Chrome for Testing version (capy_pool_a.yml)\n2026-12-10 40dedf52 ci: pin matched Chrome for Testing version (capy_entries.yml)\n2026-12-09 016b41b5 ci(audit): rebase + retry before pushing audit artefacts",
+    "content_hash": "a374f3315bb4e755",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-11T03:07:45+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
