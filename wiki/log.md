@@ -14,6 +14,7 @@ layer: knowledge
 每趟 `brain.cli compile` 追加一行。無人值守 run 無 log 即失敗。
 
 <!-- COMPILE:LOG -->
+- 2026-12-16 · chunks=304 created=0 updated=5 obs=202
 - 2026-12-15 · chunks=301 created=0 updated=5 obs=130
 - 2026-12-15 · chunks=306 created=0 updated=5 obs=203
 - 2026-12-14 · chunks=302 created=0 updated=5 obs=131
