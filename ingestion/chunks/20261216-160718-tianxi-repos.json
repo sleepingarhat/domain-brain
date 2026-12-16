@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-16 683907fc Merge pull request #181 from sleepingarhat/claude/hkt-date-stamp-2026-12-16\n2026-12-16 a053b478 fix(model): normalize modelVersion date suffix to HKT in training path\n2026-12-16 a3ae1ade fix(model): stamp trainedOn in HKT not UTC",
+    "content_hash": "e93438106da62498",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-16T16:07:18+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
