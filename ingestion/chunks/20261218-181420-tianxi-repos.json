@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-16 8b4a5a45 Merge pull request #185 from sleepingarhat/claude/capy-dispatch-redirect-fix-2026-12-16\n2026-12-16 7eccb2a7 fix(backend): capy dispatch follow repo-rename redirect + receipt log\n2026-12-16 299dcc49 Merge pull request #184 from sleepingarhat/claude/capy-dispatch-var-toml-2026-12-16\n2026-12-16 087d8f71 Merge pull request #183 from sleepingarhat/claude/cf-capy-trigger-2026-12-16\n2026-12-16 05fad282 feat(backend): Cloudflare 5-min cron as clock for capy_odds dispatch (default off)",
+    "content_hash": "e28f8ebc8397b23e",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-18T18:14:20+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
