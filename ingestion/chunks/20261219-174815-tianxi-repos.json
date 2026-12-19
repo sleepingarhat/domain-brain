@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-18 2413a96f Merge pull request #194 from sleepingarhat/claude/elo-cf-dispatch-2026-12-19\n2026-12-18 a6e400a8 feat(backend): Cloudflare dispatch for elo-post-race after Pool A sync\n2026-12-18 8432d033 Merge pull request #192 from sleepingarhat/claude/power-calib-auto-enable-2026-12-18\n2026-12-18 ca536e79 feat(calibration): cron auto-enable power calibration once (Siu approved pre-freeze)\n2026-12-18 4374b1a2 Merge pull request #191 from sleepingarhat/claude/power-calibration-2026-12-18\n2026-12-18 0b09709f feat(calibration): power calibration of p_win, monthly expanding refit",
+    "content_hash": "e22f71ca73883f9f",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-19T17:48:15+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]

@@ -26,7 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-11-26 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:d2d34e74628c
 - 2026-11-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:695c26bf4c5f
 - 2026-11-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:3cd3f65baa4b
 - 2026-11-29 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @8b2cb488 · hash:6c7b17960f69
@@ -66,6 +65,7 @@ layer: knowledge
 - 2026-12-17 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/frozen-racing-api.md @0a74f9ef · hash:a49ba91a5805
 - 2026-12-18 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:037274cc7e94
 - 2026-12-19 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:c0d764a3dc76
+- 2026-12-19 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:b1ab80e6ef14
 
 ## 矛盾
 
