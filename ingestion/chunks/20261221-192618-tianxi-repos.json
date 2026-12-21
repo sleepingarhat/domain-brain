@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-20 fa834453 Merge pull request #198 from sleepingarhat/claude/data-gaps-2026-12-19\n2026-12-20 159c3f10 feat: going snapshot, T-2/T-1 odds, trainer profiles",
+    "content_hash": "6d5fc26d2c8405b1",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-21T19:26:18+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]

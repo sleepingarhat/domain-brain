@@ -26,7 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/MODEL.md @7193fac8 · hash:02f582232beb
 - 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/ELO.md @7193fac8 · hash:0e8e22fa47cc
 - 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/PREDICTION_LOCK.md @7193fac8 · hash:90668baeabc1
 - 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/ARCHITECTURE_AND_PAPERS.md @7193fac8 · hash:6b421e032abe
@@ -66,6 +65,7 @@ layer: knowledge
 - 2026-12-20 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @0a74f9ef · hash:2627c53393c6
 - 2026-12-20 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/routes/membership.tsx @0a74f9ef · hash:169fe3128e6a
 - 2026-12-21 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:2104c4cf2d56
+- 2026-12-21 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:d1665a55721b
 
 ## 矛盾
 
