@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-22 b306d21d Merge pull request #200 from sleepingarhat/claude/pools-route-fix-2026-12-22\n2026-12-22 5f412944 fix(odds): unshadow /pools route, latest-per-pool totals; fix race endpoint 34s/500 correlated MAX",
+    "content_hash": "1bb235ea4145035b",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-24T06:01:30+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]

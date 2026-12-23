@@ -28,7 +28,6 @@ Agent 開 session 先讀呢頁。Compile 會刷新「最近矛盾」同「最近
 ### 最近矛盾
 
 <!-- HOT:CONTRADICTIONS -->
-- [[race-2026-11-11]] 2026-11-11 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
 - [[race-2026-11-14]] 2026-11-14 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
 - [[race-2026-11-22]] 2026-11-22 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
 - [[race-2026-11-29]] 2026-11-29 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
@@ -36,6 +35,7 @@ Agent 開 session 先讀呢頁。Compile 會刷新「最近矛盾」同「最近
 - [[race-2026-12-13]] 2026-12-13 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
 - [[race-2026-12-16]] 2026-12-16 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
 - [[race-2026-12-20]] 2026-12-20 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
+- [[race-2026-12-23]] 2026-12-23 · 有完場賽果但 chunks 無當日 TX-Oracle 樣本（未回測充場）
 
 ## 矛盾
 
