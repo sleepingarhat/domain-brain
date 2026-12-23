@@ -26,11 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/ARCHITECTURE_AND_PAPERS.md @7193fac8 · hash:6b421e032abe
-- 2026-12-02 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/docs/freeze-auto-recovery-2026-10-18.md @7193fac8 · hash:8dd0e046d933
-- 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:cc0a1af5dbc1
-- 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:99920ca528ff
-- 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:628df221c66a
 - 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:a856f46187d9
 - 2026-12-05 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @de8987cd · hash:9c589ffe98d4
 - 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:ebf89445851e
@@ -66,6 +61,11 @@ layer: knowledge
 - 2026-12-21 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:d1665a55721b
 - 2026-12-22 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:fc07a3e40f13
 - 2026-12-22 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:e6acc4ead997
+- 2026-12-23 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/MODEL.md @90d2a9d4 · hash:061fac742c8c
+- 2026-12-23 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/ELO.md @90d2a9d4 · hash:f0e573905071
+- 2026-12-23 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/PREDICTION_LOCK.md @90d2a9d4 · hash:2988142525a6
+- 2026-12-23 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/docs/ARCHITECTURE_AND_PAPERS.md @90d2a9d4 · hash:95fd0a7ea98a
+- 2026-12-23 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/docs/freeze-auto-recovery-2026-10-18.md @90d2a9d4 · hash:ac1beaa95012
 
 ## 矛盾
 
