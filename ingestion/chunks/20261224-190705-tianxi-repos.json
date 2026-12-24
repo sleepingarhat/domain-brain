@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-24 83f5b50c Merge pull request #201 from sleepingarhat/claude/logger-hardening-2026-12-24\n2026-12-24 497e4cd0 logger hardening: receipt retry/loud failure, missed-slot catch-up dispatch, slot dedupe",
+    "content_hash": "9314f3d486cd1b9d",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-24T19:07:05+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
