@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-26 783bf364 Merge pull request #203 from sleepingarhat/claude/d1-cost-fix-2026-12-27\n2026-12-26 ebaaa87c fix: D1 rows_read頭4項 WIN探測seek/draw cache+CTE收窄/odds cache+index migration/profile scoped（唔改四揀）\n2026-12-26 1224bd23 Merge pull request #202 from sleepingarhat/claude/pace-formation-2026-12-26\n2026-12-26 ddf9c17f feat: 走位投影 earlyNorm/consistency + pace欄位白名單（參考用，唔改四揀）",
+    "content_hash": "57a67368500156a5",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-27T05:00:41+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
