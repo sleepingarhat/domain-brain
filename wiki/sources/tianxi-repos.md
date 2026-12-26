@@ -26,8 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:ebf89445851e
-- 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/README.md @1a4ecf96 · hash:4b7a34a719fe
 - 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/README.md @5fa8f1be · hash:ecce05a3eb9d
 - 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/reviews/repository-consistency-2026-10-24.md @5fa8f1be · hash:cecf2727b2d3
 - 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/lib/freeStage.ts @5fa8f1be · hash:e05fc2b0dcd3
@@ -66,6 +64,8 @@ layer: knowledge
 - 2026-12-23 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/docs/freeze-auto-recovery-2026-10-18.md @90d2a9d4 · hash:ac1beaa95012
 - 2026-12-24 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:a4d1fa74a198
 - 2026-12-24 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:a76b28c392d0
+- 2026-12-26 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:aefe686a0cf3
+- 2026-12-26 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:f7b13510883e
 
 ## 矛盾
 
