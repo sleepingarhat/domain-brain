@@ -26,12 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/reviews/repository-consistency-2026-10-24.md @5fa8f1be · hash:cecf2727b2d3
-- 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/lib/freeStage.ts @5fa8f1be · hash:e05fc2b0dcd3
-- 2026-12-06 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/lib/entitlement.ts @5fa8f1be · hash:288aa87be3f6
-- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:0fc3ca5986c3
-- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:ac33360b4385
-- 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:2c610b2b3b7b
 - 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:fbedc6dd9ac7
 - 2026-12-07 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @f7951fbf · hash:e03161675c50
 - 2026-12-08 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @f4430ea3 · hash:c97ad71e055c
@@ -66,6 +60,12 @@ layer: knowledge
 - 2026-12-26 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:aefe686a0cf3
 - 2026-12-26 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/(git log) · hash:f7b13510883e
 - 2026-12-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:1f63510c4f54
+- 2026-12-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/backend/README.md @44ed66cf · hash:8ccf44fff520
+- 2026-12-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:024f8ba06c7f
+- 2026-12-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/README.md @0a74f9ef · hash:eef9bb2aebe3
+- 2026-12-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/reviews/repository-consistency-2026-10-24.md @0a74f9ef · hash:54c250aa2b57
+- 2026-12-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/lib/freeStage.ts @0a74f9ef · hash:0bdbaf59d03e
+- 2026-12-27 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/src/lib/entitlement.ts @0a74f9ef · hash:809ab42b235d
 
 ## 矛盾
 
