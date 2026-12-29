@@ -26,10 +26,6 @@ layer: knowledge
 ## 觀察
 
 （較早 2 條觀察已截斷，矛盾區保留）
-- 2026-12-08 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:0c5d54f7673f
-- 2026-12-10 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:379d154cd63e
-- 2026-12-11 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:425d559c0d1f
-- 2026-12-12 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:8eed22f988d8
 - 2026-12-14 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:aa63650db554
 - 2026-12-16 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:b7cf4b63c411
 - 2026-12-16 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:b9b021ff61b1
@@ -66,6 +62,10 @@ layer: knowledge
 - 2026-12-28 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @3c829495 · hash:233c6c38fe46
 - 2026-12-28 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/README.md @3c829495 · hash:8a382398f328
 - 2026-12-28 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-racing/(git log) · hash:3fa0e1ff11e7
+- 2026-12-29 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @0a74f9ef · hash:3f74f3679921
+- 2026-12-29 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @0a74f9ef · hash:bd032e2abded
+- 2026-12-29 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @0a74f9ef · hash:de8eda15b160
+- 2026-12-29 · tianxi-repos · 文件  — 文件更新 sleepingarhat/tianxi-web/docs/blueprint/tianxi-racing-blueprint-2026-10-13.md @0a74f9ef · hash:2cee07314659
 
 ## 矛盾
 
