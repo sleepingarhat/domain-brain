@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2026-12-30 37b4d22b ci: safe push retry for 5 workflows without git_sync (#208)\n2026-12-30 8db15dbc fix(sync): concurrent data pushes no longer fail on last_sync.json (#207)\n2026-12-30 0b6f190a fix(trainers): accept Current-season identity-verified zero-record proof (visiting trainers' Previous page has no name)\n2026-12-30 64108f8a fix(audit): record identity-verified zero-record trainers (visiting HKIR trainers) so audit separates 'officially none' from 'not collected'\n2026-12-30 e13ee4a9 fix(ci): restore backend deploy gate — market-blend/meetings test shims support db.batch; late odds snapshot type (no runtime change)\n2026-12-30 ecd757c4 Merge PR #206: running_comments seek + sectional horse index migration (D1 rows_read)\n2026-12-30 3629ed6d fix: running_comments form-window seek (106k→~100 rows_read/exec) + proposed sectional horse index migration (not applied)",
+    "content_hash": "66b436dfe2d97bc7",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2026-12-30T19:28:51+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
