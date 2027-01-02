@@ -1,0 +1,19 @@
+[
+  {
+    "source_id": "tianxi-repos",
+    "title": "sleepingarhat/tianxi-racing:recent-commits",
+    "content": "2027-01-02 3c30c808 Merge pull request #213 from sleepingarhat/fix/capy-pending-wind-grace-2027-01-02\n2027-01-02 0e8b33f6 Capy四項修復：pending句補齊、去空白match、wind無賽事skip、audit grace1日\n2027-01-02 9a5859fe Merge PR #212: 後台alerts加source欄列明workflow名\n2027-01-02 6bfca4b6 後台alerts加source欄列明workflow名\n2027-01-02 fadbfd96 Add MIT license for code\n2027-01-02 accb273c 修alerts截斷同TX-Oracle v3版本標籤",
+    "content_hash": "8be20526edc72ab8",
+    "metadata": {
+      "kind": "repo_doc",
+      "repo": "sleepingarhat/tianxi-racing",
+      "path": "(git log)",
+      "url": "https://github.com/sleepingarhat/tianxi-racing/commits/main",
+      "fetched_at": "2027-01-02T19:00:48+08:00",
+      "domain_tags": [
+        "tianxi",
+        "dev-history"
+      ]
+    }
+  }
+]
